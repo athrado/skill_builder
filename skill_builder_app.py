@@ -3,7 +3,6 @@ import pandas as pd
 from itertools import product
 import uuid
 import json
-import graphviz
 
 # --------------------------------------------------
 # Page config
